@@ -1,80 +1,70 @@
-# Hi, I'm Kuthadi Praveen Kumar 👋
+# Kuthadi Praveen Kumar
 
-### Node.js Backend Developer | Full-Stack Software Engineer
+**Backend-focused Full-Stack Developer · Node.js · Express.js · React.js · MongoDB · PostgreSQL**
 
-📍 Hyderabad, India
+📍 Hyderabad, India · 🟢 Open to work — immediate joiner · [LinkedIn](https://www.linkedin.com/in/kuthadipraveen/)
 
-I'm a **backend-focused Full-Stack Software Engineer** with **2.5+ years of hands-on software development experience** and over 6 years of overall professional experience.
-
-I specialize in building and maintaining web applications using **Node.js, Express.js, React.js, MongoDB, MySQL, and PostgreSQL**.
-
-My professional work includes REST API development, authentication, database optimization, performance improvements, legacy application refactoring, and production support.
-
-## 🛠️ Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Backend | Node.js, Express.js, REST APIs |
-| Frontend | JavaScript, React.js, CanJS, HTML5, CSS3, Bootstrap |
-| Databases | MongoDB, PostgreSQL, MySQL |
-| Tools | Git, GitHub, Figma |
-| Engineering | API Integration, Authentication, Validation, Database Optimization, Agile Development |
-
-## 💼 Professional Experience
-
-### Consultant Software Engineer — ScriptBees
-*February 2023 – August 2025*
-
-- Developed full-stack applications using Node.js, Express.js, React.js and SQL/NoSQL databases.
-- Built and maintained REST APIs with authentication, validation, error handling and database integration.
-- Improved average API response times by approximately **30%** through query analysis, schema refactoring and indexing.
-- Refactored legacy code to improve maintainability and separation of concerns.
-- Collaborated on development, code reviews, QA, deployments, production troubleshooting and hotfixes.
-
-### VolunteerMark — Volunteer Management Platform
-
-Contributed to a platform for nonprofits and event coordinators supporting volunteer registration, event scheduling, attendance tracking and service-hour monitoring.
-
-**My contributions:**
-- Developed REST APIs using Node.js and Express.js.
-- Designed MongoDB schemas for volunteers, events, positions and attendance.
-- Supported one-time events, scheduled positions and flexible recurring volunteer opportunities.
-- Contributed to the CanJS frontend and migration toward React.js.
-
-**Tech stack:** Node.js, Express.js, MongoDB, CanJS, React.js, JavaScript.
-
-*Professional project experience; source code is not presented as publicly available.*
-
-## 🚀 Featured Project
-
-### [Tasty Kitchens — Food Ordering Application](https://github.com/praveen6289/TastyKitchen-mini-project)
-
-A responsive restaurant browsing and food ordering application.
-
-**Features:**
-- Restaurant listings, ratings and sorting.
-- Restaurant and menu details.
-- Cart management.
-- Login and protected routes.
-- API integration with loading and error handling.
-- Responsive layouts based on Figma designs.
-
-**Tech stack:** React.js, JavaScript, Bootstrap, React Router, REST APIs.
-
-## 📚 Currently Focused On
-
-- Advanced Node.js and backend architecture.
-- REST API design and security.
-- PostgreSQL and MongoDB optimization.
-- System design and scalable applications.
-- Automated testing and maintainable code.
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Kuthadi Praveen Kumar](https://www.linkedin.com/in/kuthadipraveen/)
-- **GitHub:** [@praveen6289](https://github.com/praveen6289)
-- **Location:** Hyderabad, Telangana, India
+I build and maintain REST APIs and full-stack web applications with Node.js, Express.js, React.js and SQL/NoSQL databases. I have **2.5 years of software development experience** (ScriptBees, 2023–2025), covering API design, authentication, database optimisation, legacy refactoring and production support. Before that, I worked in technical support at Genpact (2017–2021).
 
 ---
 
-*Building reliable backend systems and continually improving as a software engineer.*
+## 🛠️ Tech stack
+
+| Area | Technologies |
+|---|---|
+| **Backend** | Node.js, Express.js, REST APIs, JWT authentication, input validation, error handling |
+| **Databases** | MongoDB (schema design, indexing, Atlas), PostgreSQL, MySQL |
+| **Frontend** | JavaScript (ES6+), React.js (Hooks, Context API, React Router), HTML5, CSS3, Bootstrap |
+| **Testing** | Automated API tests with the Node.js test runner and Supertest |
+| **DevOps & Cloud** | Docker, Docker Compose, Nginx, CI/CD, GCP (Cloud Run, Cloud Build, Artifact Registry, Secret Manager) |
+| **Tools** | Git, GitHub, Git Flow, Webpack, Babel |
+
+---
+
+## 💼 Experience
+
+### Consultant, Software Engineer — ScriptBees IT Pvt Ltd, Hyderabad
+*Feb 2023 – Aug 2025*
+
+- Built and maintained REST APIs in Node.js and Express.js with authentication, validation, error handling and database integration.
+- Cut average API response times by about **30%** through query analysis, schema refactoring and indexing.
+- Wrote automated API tests with the Node.js test runner and Supertest.
+- Refactored legacy code for maintainability and clearer separation of concerns.
+- Took part in code reviews, QA, deployments, production troubleshooting and hotfixes.
+
+**Client project — VolunteerMark (volunteer management platform)**
+A platform for nonprofits and event coordinators to handle volunteer registration, event scheduling, attendance and service hours.
+- Developed REST APIs in Node.js and Express.js.
+- Designed MongoDB schemas for volunteers, events, positions and attendance, supporting one-time, scheduled and recurring opportunities.
+- Worked on the CanJS front end and its migration to React.js.
+
+*Client work — the source code is private.*
+
+---
+
+## 📂 Projects
+
+### [TaskHubly](https://github.com/praveen6289/TaskHubly) — full-stack task manager
+A task management app built as an npm-workspaces monorepo, with a Node.js/Express REST API, a React front end and a containerised deployment setup.
+
+- **REST API (Express 5 + MongoDB):** create, list, fetch, update and delete tasks, with a health-check endpoint.
+- **Validation:** strict input checks on create and update, with a whitelist of updatable fields, so clients can't overwrite IDs or timestamps.
+- **Error handling:** central error handler that hides internal messages in production, plus JSON 404 handling for unknown routes.
+- **Request tracing:** middleware that gives every request a unique `X-Request-Id` and uses it in logs.
+- **Testing:** automated API tests with the Node.js test runner and Supertest, covering validation, error and routing cases.
+- **Docker:** multi-stage client build served by Nginx, a server image, and Docker Compose with MongoDB, a health check and a persistent volume.
+- **CI:** GitHub Actions runs the backend tests and the front-end build on every push.
+
+**Stack:** Node.js 22, Express 5, MongoDB, React 19, React Router 7, Webpack, Babel, Docker, Docker Compose, Nginx, GitHub Actions
+
+---
+
+## 📚 Currently working on
+
+- Backend architecture and system design for scalable Node.js services
+- API security and testing practices
+- MongoDB and PostgreSQL performance tuning
+
+---
+
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kuthadipraveen/).
